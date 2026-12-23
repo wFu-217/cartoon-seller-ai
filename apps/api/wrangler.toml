@@ -3,14 +3,11 @@ main = "src/index.ts"
 compatibility_date = "2026-12-23"
 workers_dev = true
 
-# Before local D1 use or deployment:
-# 1. Create/select the intended development D1 database.
-# 2. Replace the placeholder database_id with that database's ID.
-# 3. Apply migrations from the repository root using the documented command.
+# Development D1 database. Production resources must be configured separately.
 [[d1_databases]]
 binding = "DB"
 database_name = "cartoon-seller-ai-dev"
-database_id = "REPLACE_WITH_DEV_D1_DATABASE_ID"
+database_id = "f016a31f-0ff6-43ef-a32f-198fbd56789a"
 migrations_dir = "../../migrations"
 
 [vars]
