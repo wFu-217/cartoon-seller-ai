@@ -1,0 +1,3 @@
+# Copy to .dev.vars for local development only.
+# Never commit real secrets or access tokens.
+# APP_ORIGIN=http://localhost:3000
