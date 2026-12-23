@@ -1,0 +1,17 @@
+name = "cartoon-seller-ai-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-23"
+workers_dev = true
+
+# Before local D1 use or deployment:
+# 1. Create/select the intended development D1 database.
+# 2. Replace the placeholder database_id with that database's ID.
+# 3. Apply migrations from the repository root using the documented command.
+[[d1_databases]]
+binding = "DB"
+database_name = "cartoon-seller-ai-dev"
+database_id = "REPLACE_WITH_DEV_D1_DATABASE_ID"
+migrations_dir = "../../migrations"
+
+[vars]
+APP_ENV = "development"
