@@ -90,7 +90,7 @@ CREATE TABLE IF NOT EXISTS usage_ledger (
   job_id TEXT,
   event_type TEXT NOT NULL
     CHECK (event_type IN ('reserve', 'consume', 'release', 'refund', 'adjustment')),
-  quantity REAL NOT NULL CHECK (quantity >= 0),
+  quantity REAL NOT NULL CHECK (event_type = 'adjustment' OR quantity >= 0),
   unit TEXT NOT NULL,
   policy_version TEXT NOT NULL,
   idempotency_key TEXT NOT NULL UNIQUE,
