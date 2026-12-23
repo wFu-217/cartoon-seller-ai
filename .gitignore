@@ -1,0 +1,76 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.flutter-plugins-dependencies
+
+# Node / web
+node_modules/
+dist/
+.next/
+.nuxt/
+.output/
+coverage/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local media, datasets, and model artifacts
+media/
+uploads/
+outputs/
+frames/
+datasets/
+checkpoints/
+weights/
+models/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.engine
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+.cache/
